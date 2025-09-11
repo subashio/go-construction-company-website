@@ -491,7 +491,7 @@ export const ProjectPageCardItems = [
   {
     title: "Individual House (1200 Sq. Ft.)",
     category: "Residential",
-    description: "Spacious and stylish home – east-facing house (20 x 72).",
+    description: "Spacious and stylish home – north-facing house (20 x 72).",
     image: "/pictures/home-14/img-1.jpg",
     images: [
       "/pictures/home-14/img-1.jpg",
