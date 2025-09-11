@@ -475,6 +475,7 @@ export const ProjectPageCardItems = [
       "/pictures/home-1/img-17.jpg",
     ],
   },
+
   {
     title: "Individual House (1200 Sq. Ft.)",
     category: "Residential",
@@ -488,6 +489,40 @@ export const ProjectPageCardItems = [
     ],
   },
   {
+    title: "Individual House (1200 Sq. Ft.)",
+    category: "Residential",
+    description: "Spacious and stylish home – east-facing house (20 x 72).",
+    image: "/pictures/home-14/img-1.jpg",
+    images: [
+      "/pictures/home-14/img-1.jpg",
+      "/pictures/home-14/img-2.jpg",
+      "/pictures/home-14/img-3.1.jpg",
+      "/pictures/home-14/img-3.jpg",
+      "/pictures/home-14/img-4.jpg",
+      "/pictures/home-14/img-5.jpg",
+      "/pictures/home-14/img-6.jpg",
+      "/pictures/home-14/img-7.1.jpg",
+      "/pictures/home-14/img-8.jpg",
+      "/pictures/home-14/img-8.1.jpg",
+      "/pictures/home-14/img-9.jpg",
+      "/pictures/home-14/img-10.jpg",
+      "/pictures/home-14/img-11.jpg",
+      "/pictures/home-14/img-12.jpg",
+      "/pictures/home-14/img-13.jpg",
+      "/pictures/home-14/img-14.jpg",
+      "/pictures/home-14/img-15.jpg",
+      "/pictures/home-14/img-16.jpg",
+      "/pictures/home-14/img-17.jpg",
+      "/pictures/home-14/img-18.jpg",
+      "/pictures/home-14/img-19.jpg",
+      "/pictures/home-14/img-20.1.jpg",
+      "/pictures/home-14/img-20.jpg",
+      "/pictures/home-14/img-21.jpg",
+      "/pictures/home-14/img-22.jpg",
+      "/pictures/home-14/img-23.jpg",
+    ],
+  },
+  {
     title: "Individual House (900 Sq. Ft.)",
     category: "Residential",
     description:
@@ -495,6 +530,7 @@ export const ProjectPageCardItems = [
     image: "/pictures/home-10/img-1.jpeg",
     images: ["/pictures/home-10/img-1.jpeg", "/pictures/home-10/img-2.jpeg"],
   },
+
   {
     title: "Individual House - duplex house (900 Sq. Ft.)",
     category: "Residential",
@@ -513,6 +549,7 @@ export const ProjectPageCardItems = [
       "/pictures/home-3/img-11.jpg",
     ],
   },
+
   {
     title: "Individual House (1200 Sq. Ft.)",
     category: "Residential",

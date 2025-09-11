@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     "Go Construction",
     "Go Construction company",
     "Construction Company",
+    "construction company in pondicherry",
     "Pondicherry construction company",
     "best construction company in chennai",
     "construction company chennai",
