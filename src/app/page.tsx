@@ -16,7 +16,7 @@ export default function Home() {
       <AboutSection />
       <ServiceSection />
       <Projectsection />
-      <BannerSection />
+      {/* <BannerSection /> */}
       <CtaSection />
     </section>
   );

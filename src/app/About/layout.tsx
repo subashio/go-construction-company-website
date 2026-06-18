@@ -1,7 +1,6 @@
 import Navbar from "@/components/Navbar";
 import ScrollProgressBar from "@/components/ui/scroll-progress-bar";
 import type { Metadata } from "next";
-
 export const metadata: Metadata = {
   title: "About Us",
   description:

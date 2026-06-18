@@ -13,7 +13,7 @@ export const sendContactForm = async (data: ContactMessage) => {
     const errorMessage = await res.json().catch(() => null);
     throw new Error(
       errorMessage?.message ||
-        `Failed to send message with status ${res.status}`
+        `Failed to send message with status ${res.status}`,
     );
   }
 
