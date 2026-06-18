@@ -1,5 +1,5 @@
 import AboutSection from "@/components/AboutSection";
-import BannerSection from "@/components/BannerSection";
+// import BannerSection from "@/components/BannerSection";
 import CtaSection from "@/components/CtaSection";
 import HeroSection from "@/components/HeroSection";
 import Navbar from "@/components/Navbar";
